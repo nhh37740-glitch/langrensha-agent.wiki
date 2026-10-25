@@ -1,37 +1,32 @@
 # 雾钟镇：狼人杀智能体项目
 
-完整可玩版现已推进至 v0.4.0，新增 HTTPS、备份恢复与完整安装包自动发布：一名真人、十一位 DeepSeek 旅人，完整十二人预女猎白规则、全部身份技能、警长与平票、死亡触发、自爆和胜负，连接 Phaser 场景/人物/可见能力动画。真人与 AI 先按权限检索，再使用工具或获得有来源的札记建议。
+一名真人与十一名 DeepSeek AI，在 Phaser 钟楼广场完成十二人文字对局。当前可玩世界为雾钟镇；Wiki 提供导航，正式需求、规则与验收证据以仓库文档及对应 Issue / PR 为准。
 
-## 直接使用
+## 当前状态（2026-10-25）
 
-- [v0.4.0 完整安装包与发布说明](https://github.com/nhh37740-glitch/langrensha-agent/releases/tag/v0.4.0)
-- [完整运行、wheel 与容器部署](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/开发/完整可玩版运行与部署.md)
-- [完整验收及桌面/手机/结局截图](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/验收/完整可玩版验收.md)
-- [v0.4.0 版本、HTTPS 与自动发布架构图](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/版本/v0.4.0/版本说明.md)
+| 项目 | 状态与入口 |
+| --- | --- |
+| 最新公开版本 | [v0.5.0 雾钟镇](https://github.com/nhh37740-glitch/langrensha-agent/releases/tag/v0.5.0) |
+| 主线新增交付 | 轻量中文语义 RAG 已合入并验收，文档归档 v0.6.0；尚未打 tag 或创建 Release。见 [RAG 说明](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/开发/RAG语义检索说明.md)与 [版本说明](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/版本/v0.6.0/版本说明.md) |
+| 本轮部署验收 | [#14](https://github.com/nhh37740-glitch/langrensha-agent/issues/14) 已按用户调整为 Codex 本地部署验收并完成；RAG 实际容器、浏览器及权限复测见 [#45](https://github.com/nhh37740-glitch/langrensha-agent/pull/45)。用户服务器生产部署尚未执行 |
+| 下一大版本 | **群星渡海**（拟 v0.7.0），只登记命名与排队；三个世界书尚未调研或实施。见 [版本路线](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/版本/v0.7.0/版本说明.md) |
+| 开发自动化余项 | [#36](https://github.com/nhh37740-glitch/langrensha-agent/issues/36)：DSH 开发与 PR 链路已验证，Codex 原生定时任务尚未创建；GitHub Actions 调度保持停用 |
 
-- [生产 HTTPS、备份与恢复命令](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/开发/HTTPS部署与备份恢复.md)
-- [HTTPS 与真实模型完整局验收](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/验收/HTTPS部署与恢复验收.md)
+## 从哪里开始
 
-## 正式依据
+- **使用与部署**：[README 快速启动](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/README.md)、[完整运行与安装包](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/开发/完整可玩版运行与部署.md)、[HTTPS 与备份恢复](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/开发/HTTPS部署与备份恢复.md)。
+- **任务进度**：[GitHub Project 看板](https://github.com/users/nhh37740-glitch/projects/2)（同步进度见 [#50](https://github.com/nhh37740-glitch/langrensha-agent/issues/50)，当前写权限受限时以 Issue 为准）、[开放 Issue](https://github.com/nhh37740-glitch/langrensha-agent/issues)、[GitHub Actions](https://github.com/nhh37740-glitch/langrensha-agent/actions)。受阻事项以 Issue 标签与讨论为准，已关闭不等同于已发布。
+- **项目与规则**：[项目说明](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/项目说明.md)、[开发流程与协作规范](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/规范/开发流程与协作规范.md)、[需求基线](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/需求/需求分析.md)、[完整实施规格](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/详细设计/首个可玩版本/完整可玩版实施规格.md)。
+- **看懂源码**：[新手源码讲解](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/版本/v0.5.1/新手源码讲解.md)、[RAG 检索流程与图源](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/版本/v0.6.0/版本说明.md)、[代码架构管理方案](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/架构/代码架构管理方案.md)。
+- **开发分工与运行事实**：[DSH 无人值守开发与调度现状](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/开发/DeepSeek无人值守开发与验收.md)。DSH 负责开发及修正，监督者负责核查、验收与推进；工作规则统一引用正式规范。
 
-- [项目说明](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/项目说明.md)
-- [需求基线](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/需求/需求分析.md)
-- [完整实施规格与规则裁定](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/详细设计/首个可玩版本/完整可玩版实施规格.md)
-- [开发流程与协作规范](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/规范/开发流程与协作规范.md)
+## 最近完成与排队
 
-## 交付与后续
+- 已完成：[#38 Issue 正文长度文档规则](https://github.com/nhh37740-glitch/langrensha-agent/issues/38)、[#43 轻量语义检索](https://github.com/nhh37740-glitch/langrensha-agent/issues/43)、[#44 诗意版本命名](https://github.com/nhh37740-glitch/langrensha-agent/issues/44)、[#46 验收与审查节奏](https://github.com/nhh37740-glitch/langrensha-agent/issues/46)。规则内容以正式规范为准。
+- 排队：[#39 海伯利安](https://github.com/nhh37740-glitch/langrensha-agent/issues/39)、[#40 三体](https://github.com/nhh37740-glitch/langrensha-agent/issues/40)、[#41 原创「潮汐档案馆」](https://github.com/nhh37740-glitch/langrensha-agent/issues/41)。按已确定前置条件串行进入，本次维护不启动内容研发。
 
-- [运维与完整包自动发布 PR #18](https://github.com/nhh37740-glitch/langrensha-agent/pull/18)：163 项 Python 测试、五项 Actions 检查及 GitHub Codex 审核；真实 HTTPS 完整局第 4 日好人胜利，120 个 AI 窗口和 240 次原生工具成功调用。Release 附件含网页完整 wheel、源码、依赖约束、配置示例及实际文件 SHA256SUMS。云端预览可用，正式用户服务器仍待连接信息。
+## 历史交付资料
 
-- [完整功能 PR #13](https://github.com/nhh37740-glitch/langrensha-agent/pull/13)：已合并；126 项 Python、3 项实际浏览器交互、完整发行包独立启动、容器和 Archify 图检查通过，GitHub Codex 复审完成。两次真实 DeepSeek 完整局及札记另有验收记录。
-- [中文 Project 看板](https://github.com/users/nhh37740-glitch/projects/2)：首版功能 Issue #1～#6 已全部 Done；早期内核与 DeepSeek 接入也已 Done。
-- [暗牌呈现补丁 PR #16](https://github.com/nhh37740-glitch/langrensha-agent/pull/16)：补充专属提示与放弃记录隔离，实际亮牌仍公开；已通过审查合并。
-- [用户服务器部署 #14](https://github.com/nhh37740-glitch/langrensha-agent/issues/14)：尚缺 SSH 连接、部署账号及 HTTPS 域名；应用可运行、发行包可安装不等于已在用户服务器上线。
-- [GitHub Actions](https://github.com/nhh37740-glitch/langrensha-agent/actions)
-
-## 历史版本
-
-- [v0.1.0 最小内核](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/版本/v0.1.0/版本说明.md)
-- [v0.2.0 DeepSeek 演练](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/版本/v0.2.0/版本说明.md)
-
-Wiki 只作导航；正式决定、裁定与验收边界以仓库文档及关联 PR 为准。历史内核演练保留兼容，完整游戏入口为 langrensha-web。当前只有雾钟镇一个世界，增加其他世界时再验收视觉切换。
+- [完整功能 PR #13](https://github.com/nhh37740-glitch/langrensha-agent/pull/13)、[暗牌呈现补丁 PR #16](https://github.com/nhh37740-glitch/langrensha-agent/pull/16)、[HTTPS 与备份恢复 PR #18](https://github.com/nhh37740-glitch/langrensha-agent/pull/18)。
+- [完整可玩版验收记录](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/验收/完整可玩版验收.md)、[HTTPS 与恢复验收记录](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/验收/HTTPS部署与恢复验收.md)。历史真实对局与本轮本地验收分别留证，不混用范围。
+- [v0.1.0 内核演练](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/版本/v0.1.0/版本说明.md)、[v0.2.0 DeepSeek 演练](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/版本/v0.2.0/版本说明.md)。
