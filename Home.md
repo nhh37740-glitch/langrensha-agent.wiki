@@ -9,7 +9,7 @@
 | 最新公开版本 | [v0.5.0 雾钟镇](https://github.com/nhh37740-glitch/langrensha-agent/releases/tag/v0.5.0) |
 | 主线新增交付 | 轻量中文语义 RAG 已合入并验收，文档归档 v0.6.0；尚未打 tag 或创建 Release。见 [RAG 说明](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/开发/RAG语义检索说明.md)与 [版本说明](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/版本/v0.6.0/版本说明.md) |
 | 本轮部署验收 | [#14](https://github.com/nhh37740-glitch/langrensha-agent/issues/14) 已按用户调整为 Codex 本地部署验收并完成；RAG 实际容器、浏览器及权限复测见 [#45](https://github.com/nhh37740-glitch/langrensha-agent/pull/45)。用户服务器生产部署尚未执行 |
-| 下一大版本 | **群星渡海**（拟 v0.7.0），只登记命名与排队；三个世界书尚未调研或实施。见 [版本路线](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/版本/v0.7.0/版本说明.md) |
+| 下一大版本 | **群星渡海**（拟 v0.7.0），DSH leader 与三名原生队员已分工并行推进调研和必要实现；尚未交付或发布。最新团队任务见 [#52](https://github.com/nhh37740-glitch/langrensha-agent/issues/52)，仓库规则同步中。见 [版本路线](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/版本/v0.7.0/版本说明.md) |
 | 开发自动化余项 | [#36](https://github.com/nhh37740-glitch/langrensha-agent/issues/36)：DSH 开发与 PR 链路已验证，Codex 原生定时任务尚未创建；GitHub Actions 调度保持停用 |
 
 ## 从哪里开始
@@ -23,7 +23,7 @@
 ## 最近完成与排队
 
 - 已完成：[#38 Issue 正文长度文档规则](https://github.com/nhh37740-glitch/langrensha-agent/issues/38)、[#43 轻量语义检索](https://github.com/nhh37740-glitch/langrensha-agent/issues/43)、[#44 诗意版本命名](https://github.com/nhh37740-glitch/langrensha-agent/issues/44)、[#46 验收与审查节奏](https://github.com/nhh37740-glitch/langrensha-agent/issues/46)。规则内容以正式规范为准。
-- 排队：[#39 海伯利安](https://github.com/nhh37740-glitch/langrensha-agent/issues/39)、[#40 三体](https://github.com/nhh37740-glitch/langrensha-agent/issues/40)、[#41 原创「潮汐档案馆」](https://github.com/nhh37740-glitch/langrensha-agent/issues/41)。按已确定前置条件串行进入，本次维护不启动内容研发。
+- 团队推进：[#39 海伯利安](https://github.com/nhh37740-glitch/langrensha-agent/issues/39)、[#40 三体](https://github.com/nhh37740-glitch/langrensha-agent/issues/40)、[#41 原创「潮汐档案馆」](https://github.com/nhh37740-glitch/langrensha-agent/issues/41)。按用户最新要求由三名队员独立工作区、独立 Issue/PR 并行处理；leader 协调，审查通过后合并，监督者做大版本验收。研究使用可核验公开或授权材料，未取用授权未明的小说全文。
 
 ## 历史交付资料
 
