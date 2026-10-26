@@ -22,6 +22,7 @@
 
 - 三本新世界书已完成：[#39 海伯利安](https://github.com/nhh37740-glitch/langrensha-agent/issues/39)、[#40 三体](https://github.com/nhh37740-glitch/langrensha-agent/issues/40)、[#41 潮汐档案馆](https://github.com/nhh37740-glitch/langrensha-agent/issues/41)；用户提供资料的调研交付见 [PR #62](https://github.com/nhh37740-glitch/langrensha-agent/pull/62)。
 - [PR #65 世界选择与主题](https://github.com/nhh37740-glitch/langrensha-agent/pull/65)、[PR #66 默认调试观察](https://github.com/nhh37740-glitch/langrensha-agent/pull/66)、[PR #69 完整素材](https://github.com/nhh37740-glitch/langrensha-agent/pull/69)、[PR #70 叙事标签修复](https://github.com/nhh37740-glitch/langrensha-agent/pull/70)均已合并；相应 CI 与 Codex 审查已完成。
+- [#71 模型调用异常](https://github.com/nhh37740-glitch/langrensha-agent/issues/71)：真实三体对局第4天结束，结局/刷新/调试开关/新局隔离通过；110个AI窗口中4次调用异常自动弃权待排查。DSH已创建goal，但当前DeepSeek返回402且余额接口is_available=false，任务受阻、进程已退出。
 - [#50 Project 同步](https://github.com/nhh37740-glitch/langrensha-agent/issues/50)：本轮写入仍返回 `Resource not accessible by integration`，看板尚未同步，以 [Issue](https://github.com/nhh37740-glitch/langrensha-agent/issues) 状态为准。
 - [#36 原生定时验收](https://github.com/nhh37740-glitch/langrensha-agent/issues/36)：当前会话仍无 Codex Automations 创建接口，任务未创建；GitHub Actions 调度保持停用。
 
