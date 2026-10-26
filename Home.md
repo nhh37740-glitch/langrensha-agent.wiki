@@ -22,8 +22,10 @@
 
 - 三本新世界书已完成：[#39 海伯利安](https://github.com/nhh37740-glitch/langrensha-agent/issues/39)、[#40 三体](https://github.com/nhh37740-glitch/langrensha-agent/issues/40)、[#41 潮汐档案馆](https://github.com/nhh37740-glitch/langrensha-agent/issues/41)；用户提供资料的调研交付见 [PR #62](https://github.com/nhh37740-glitch/langrensha-agent/pull/62)。
 - [PR #65 世界选择与主题](https://github.com/nhh37740-glitch/langrensha-agent/pull/65)、[PR #66 默认调试观察](https://github.com/nhh37740-glitch/langrensha-agent/pull/66)、[PR #69 完整素材](https://github.com/nhh37740-glitch/langrensha-agent/pull/69)、[PR #70 叙事标签修复](https://github.com/nhh37740-glitch/langrensha-agent/pull/70)均已合并；相应 CI 与 Codex 审查已完成。
-- [#71 模型调用异常](https://github.com/nhh37740-glitch/langrensha-agent/issues/71)：真实三体对局第4天结束，结局/刷新/调试开关/新局隔离通过；110个AI窗口中4次调用异常自动弃权待排查。DSH已创建goal，但当前DeepSeek返回402且余额接口is_available=false，任务受阻、进程已退出。
+- [#71 模型调用诊断](https://github.com/nhh37740-glitch/langrensha-agent/issues/71)：[PR #77](https://github.com/nhh37740-glitch/langrensha-agent/pull/77)已合并，5项CI及Codex审查通过；监督者独立验证四世界异常分类、脱敏、降级与隔离通过。历史4次异常类别已无法回溯，仍保持未知。
+- [#73 单人模式](https://github.com/nhh37740-glitch/langrensha-agent/issues/73)：[PR #75](https://github.com/nhh37740-glitch/langrensha-agent/pull/75)已合并，默认启动配置永久禁用spawn/fork；DSH目前单人处理[#72世界书正文](https://github.com/nhh37740-glitch/langrensha-agent/issues/72)，后续按序推进[#74技能主题](https://github.com/nhh37740-glitch/langrensha-agent/issues/74)、[#78人物场景演出](https://github.com/nhh37740-glitch/langrensha-agent/issues/78)。
+- [#76音乐提示词](https://github.com/nhh37740-glitch/langrensha-agent/issues/76)：41首配乐及12条可选转场提示词已交付，由用户用Gemini生成和试听；音频尚未生成或接入。
 - [#50 Project 同步](https://github.com/nhh37740-glitch/langrensha-agent/issues/50)：本轮写入仍返回 `Resource not accessible by integration`，看板尚未同步，以 [Issue](https://github.com/nhh37740-glitch/langrensha-agent/issues) 状态为准。
-- [#36 原生定时验收](https://github.com/nhh37740-glitch/langrensha-agent/issues/36)：当前会话仍无 Codex Automations 创建接口，任务未创建；GitHub Actions 调度保持停用。
+- [#36 定时巡检核验](https://github.com/nhh37740-glitch/langrensha-agent/issues/36)：Codex目标已自动续跑并完成本轮巡检；固定每小时计划与跨休眠持续性仍待核验，GitHub Actions调度保持停用。
 
 DSH 负责按 Issue 开发、提 PR 与修正；监督者负责测试、验收、提单、规则维护及推进。已合并、已关闭与已发布分别记录。[Project 看板](https://github.com/users/nhh37740-glitch/projects/2) · [Actions](https://github.com/nhh37740-glitch/langrensha-agent/actions) · [自动化现状](https://github.com/nhh37740-glitch/langrensha-agent/blob/main/文档/开发/DeepSeek无人值守开发与验收.md)。
